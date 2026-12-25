@@ -21,6 +21,10 @@ Everything is processed locally in the browser tab. No file ever leaves your dev
 
 OCR, Word/Excel/PowerPoint conversion, password protect/unlock, true redaction, deskew, and PDF repair are not included. Edited text is covered and redrawn locally; use the flatten export mode to remove the original text from edited pages.
 
+## Android app
+
+Download the APK from [Releases](https://github.com/lakshmeshwar15183-bit/personal-pdf-editor/releases) and install it (Android 7.0+). The editor is bundled inside the app, so it works fully offline; edited files are saved to your Downloads folder. Source is in [`android/`](android/).
+
 ## Run locally
 
 Open `index.html` in any modern browser, or serve the folder:

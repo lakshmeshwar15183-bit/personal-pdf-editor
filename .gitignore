@@ -1,0 +1,5 @@
+android/release.keystore
+android/SIGNING.txt
+android/build/
+android/assets/
+*.apk
